@@ -1,0 +1,26 @@
+# Model weights & checkpoints
+*.safetensors
+*.bin
+*.pt
+checkpoint-*/
+runs/
+logs/
+trainer_state.json
+optimizer.pt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Env files and secrets
+.env
+.env.*
+.huggingface/
+.git-credentials
+
+# Jupyter checkpoints
+*.ipynb_checkpoints/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
